@@ -1,1 +1,0 @@
-This is how you can create a page
